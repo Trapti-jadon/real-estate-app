@@ -1,0 +1,9 @@
+/// String utility extensions.
+extension StringExtensions on String {
+  bool get isNullOrEmpty => trim().isEmpty;
+
+  String get capitalizeFirst {
+    if (isEmpty) return this;
+    return '${this[0].toUpperCase()}${substring(1)}';
+  }
+}
